@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mass Effect - Choices</title>
+
+    <link rel="stylesheet" href="choices.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+
+    <button class="backButton" onclick="goBack()">← Tillbaka</button>
+
+    <div class="container">
+      <h1 class="title">Choices</h1>
+
+      <div class="content">
+        <div class="choiceBox" onclick="openPopup('moraliska')">
+          <h2>Moraliska val</h2>
+
+          <p>
+            I Mass Effect ställs spelaren ofta inför moraliska beslut. Dessa
+            beslut representeras av två vägar: Paragon och Renegade.
+          </p>
+
+          <p>
+            Paragon innebär att Shepard försöker vara diplomatisk, hjälpsam och
+            rättvis. Renegade innebär istället mer aggressiva och pragmatiska
+            beslut där målet är viktigare än metoden.
+          </p>
+        </div>
+
+        <div class="choiceBox" onclick="openPopup('liv')">
+          <h2>Liv och död</h2>
+
+          <p>
+            Många val i serien avgör om karaktärer överlever eller dör. Vissa
+            squadmates kan dö under uppdrag beroende på spelarens beslut och
+            förberedelser.
+          </p>
+
+          <p>
+            Detta gör att varje spelares historia kan bli annorlunda, eftersom
+            olika karaktärer kan finnas kvar eller försvinna från berättelsen.
+          </p>
+        </div>
+
+        <div class="choiceBox" onclick="openPopup('slut')">
+          <h2>Slutet på serien</h2>
+
+          <p>
+            Val från alla tre spel kan påverka hur berättelsen slutar. Beslut
+            som tas tidigt i serien kan få konsekvenser många timmar senare.
+          </p>
+
+          <p>
+            Spelarens relationer, allianser och tidigare beslut påverkar vilka
+            möjligheter som finns i slutet av berättelsen.
+          </p>
+        </div>
+
+        <div class="choiceBox" onclick="openPopup('unikt')">
+          <h2>Varför systemet är unikt</h2>
+
+          <p>
+            Mass Effect är känt för att låta spelaren bära med sig sina beslut
+            genom hela trilogin. Sparfiler kan importeras mellan spelen så att
+            tidigare val påverkar framtida händelser.
+          </p>
+
+          <p>
+            Detta gör att varje spelares upplevelse kan kännas personlig och att
+            världen förändras baserat på de beslut som tas.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- POPUP -->
+    <div id="popup" class="popup">
+      <div class="popupContent">
+        <span class="closeBtn" onclick="closePopup()">×</span>
+
+        <h2 id="popupTitle"></h2>
+        <p id="popupText"></p>
+      </div>
+    </div>
+
+    <script src="choices.js"></script>
+  </body>
+</html>

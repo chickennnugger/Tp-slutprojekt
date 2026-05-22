@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mass Effect</title>
+
+    <link rel="stylesheet" href="undersida1.css" />
+  </head>
+
+  <body>
+    <button class="backButton" onclick="goBack()">← Tillbaka</button>
+
+    <div class="page">
+      <h1>Mass Effect Information</h1>
+
+      <div class="slider">
+        <button id="prev">◀</button>
+
+        <img id="mainImage" src="mass_effect_shephard.jpg" />
+
+        <button id="next">▶</button>
+      </div>
+
+      <div class="info">
+        <p id="infoText">Commander Shepard är huvudkaraktären i Mass Effect.</p>
+      </div>
+
+      <div class="thumbnails">
+        <img src="wg52lz48hux51.jpg" onclick="setSlide(0)" />
+        <img src="masseffect2_character.jpg" onclick="setSlide(1)" />
+        <img src="mass3.jpg" onclick="setSlide(2)" />
+      </div>
+    </div>
+
+    <script src="script1.js"></script>
+  </body>
+</html>

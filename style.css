@@ -1,0 +1,501 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+
+  /* bakgrundsbild */
+
+  background-image: url("logobackground.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* gör att den inte scrollar */
+
+  background-attachment: fixed;
+}
+
+/* CONTAINER */
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.logobackground {
+  background-image: url("logobackground.jpg");
+  background-size: cover;
+  background-position: center;
+
+  height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 40px;
+}
+
+/* LOGO */
+
+.logo {
+  height: 120px;
+}
+
+/* TEXT */
+
+.textbox {
+  background: #666;
+  padding: 20px;
+  width: 300px;
+
+  margin-top: 30px;
+}
+
+/* KATEGORIER */
+
+.category {
+  background: #555;
+  padding: 30px;
+
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+.info-box {
+  width: 300px;
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+
+  border-radius: 10px;
+
+  margin-top: 30px;
+}
+
+/* mer-knappen */
+
+.more {
+  font-size: 12px;
+  color: #9ecbff;
+
+  text-decoration: none;
+}
+
+.more:hover {
+  text-decoration: underline;
+}
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  display: none;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#topBtn img {
+  width: 50px;
+  height: 50px;
+  filter: drop-shadow(0 0 5px #ff5050);
+}
+
+/* lite hover-effekt */
+#topBtn img:hover {
+  transform: scale(1.1);
+}
+/* =========================
+   MASS EFFECT LIVE STATS
+========================= */
+
+.mass-effect-stats {
+  margin-top: 80px;
+
+  padding: 35px;
+
+  border-radius: 24px;
+
+  background: rgba(0, 0, 0, 0.82);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 0 40px rgba(0, 140, 255, 0.15);
+}
+
+/* TOP */
+
+.stats-top {
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.stats-card {
+  flex: 1;
+
+  min-width: 260px;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(0, 20, 40, 0.95),
+    rgba(20, 0, 30, 0.95)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.12);
+}
+
+.game-card {
+  display: flex;
+
+  gap: 20px;
+}
+
+.game-image {
+  width: 140px;
+
+  border-radius: 14px;
+}
+
+.game-details h2 {
+  margin: 0;
+
+  font-size: 36px;
+}
+
+.game-details span {
+  color: #ff5050;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+.big-stat {
+  margin-top: 25px;
+}
+
+.big-stat p,
+.card-title {
+  color: #9ecbff;
+}
+
+.big-stat h1,
+.stats-card h1 {
+  margin: 10px 0;
+
+  font-size: 58px;
+
+  color: white;
+}
+
+/* MINI CHART */
+
+.mini-chart {
+  display: flex;
+
+  align-items: flex-end;
+
+  gap: 6px;
+
+  margin-top: 20px;
+
+  height: 90px;
+}
+
+.mini-chart div {
+  width: 16px;
+
+  border-radius: 4px;
+
+  background: linear-gradient(to top, #7b2cff, #ff6a00);
+}
+
+.mini-chart div:nth-child(1) {
+  height: 30px;
+}
+.mini-chart div:nth-child(2) {
+  height: 38px;
+}
+.mini-chart div:nth-child(3) {
+  height: 44px;
+}
+.mini-chart div:nth-child(4) {
+  height: 50px;
+}
+.mini-chart div:nth-child(5) {
+  height: 58px;
+}
+.mini-chart div:nth-child(6) {
+  height: 68px;
+}
+.mini-chart div:nth-child(7) {
+  height: 80px;
+}
+.mini-chart div:nth-child(8) {
+  height: 85px;
+}
+.mini-chart div:nth-child(9) {
+  height: 76px;
+}
+.mini-chart div:nth-child(10) {
+  height: 65px;
+}
+.mini-chart div:nth-child(11) {
+  height: 54px;
+}
+.mini-chart div:nth-child(12) {
+  height: 42px;
+}
+
+/* PEAK */
+
+.peak-line {
+  margin-top: 30px;
+
+  height: 3px;
+
+  background: #d9b44a;
+
+  box-shadow: 0 0 10px #d9b44a;
+}
+
+/* INFO */
+
+.info-row {
+  margin-top: 25px;
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.info-box-live {
+  flex: 1;
+
+  min-width: 280px;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(0, 30, 60, 0.9),
+    rgba(60, 10, 10, 0.7)
+  );
+}
+
+/* GRAPH */
+
+.bottom-section {
+  margin-top: 35px;
+}
+
+.history-box {
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.section-title {
+  margin-bottom: 25px;
+
+  font-size: 28px;
+
+  font-weight: bold;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+  .stats-top,
+  .info-row {
+    flex-direction: column;
+  }
+
+  .big-stat h1,
+  .stats-card h1 {
+    font-size: 42px;
+  }
+}
+/* FIXA KORTEN */
+
+.stats-card {
+  position: relative;
+
+  overflow: hidden;
+
+  transition: 0.3s ease;
+
+  min-height: 260px;
+}
+
+.stats-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 0 25px rgba(0, 140, 255, 0.25);
+}
+
+/* MATCHAR TRACKER.GG */
+
+.stats-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(0, 140, 255, 0.08),
+    rgba(255, 0, 80, 0.04)
+  );
+
+  pointer-events: none;
+}
+
+.edition-text {
+  display: inline-block;
+
+  margin-top: 5px;
+
+  color: #7abfff;
+
+  font-size: 14px;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+}
+
+/* GRAF BOX */
+
+.history-box {
+  position: relative;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: inset 0 0 40px rgba(0, 140, 255, 0.04);
+}
+
+/* MER TRACKER LOOK */
+
+.history-box::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(180deg, rgba(0, 140, 255, 0.03), transparent);
+
+  pointer-events: none;
+}
+/* =========================
+   FINAL GRAPH FIX
+========================= */
+
+.history-box {
+  position: relative;
+
+  height: 500px;
+
+  min-height: 500px;
+
+  max-height: 500px;
+
+  overflow: hidden;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(0, 15, 30, 0.92),
+    rgba(5, 5, 10, 0.96)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: inset 0 0 30px rgba(0, 140, 255, 0.05);
+}
+
+/* GRAF */
+
+#populationChart {
+  width: 100% !important;
+
+  height: 100% !important;
+
+  display: block;
+}
+
+/* GAME CARD UTAN BILD */
+
+.game-card {
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+/* =========================
+   GRAPH SWITCH BUTTONS
+========================= */
+
+.graph-switch {
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 25px;
+}
+
+.graph-btn {
+  padding: 12px 22px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: bold;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  transition: 0.25s ease;
+}
+
+.graph-btn:hover {
+  background: rgba(0, 140, 255, 0.35);
+}
+
+.graph-btn.active {
+  background: linear-gradient(90deg, #0066ff, #00aaff);
+
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.35);
+}

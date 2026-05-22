@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Min hemsida</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+
+    <main class="container">
+      <header class="logobackground">
+        <img src="logo.png" class="logo" alt="Mass Effect logga" />
+      </header>
+
+      <section class="textbox">
+        <p>
+          Mass Effect är en sci-fi spelserie där du spelar som Commander
+          Shepard. Du utforskar galaxen, bygger allianser mellan olika arter och
+          försöker stoppa ett uråldrigt hot som hotar allt liv.
+        </p>
+
+        <a href="undersida1.html" class="more">Mer →</a>
+      </section>
+
+      <section class="category">
+        <h3>Karaktärer</h3>
+        <p>
+          Mass Effect är känt för sina många minnesvärda karaktärer från olika
+          arter i galaxen. Du spelar som Commander Shepard, en soldat som får
+          uppdraget att stoppa det uråldriga hotet från Reapers. Under resans
+          gång möter du flera följeslagare som hjälper dig, som Garrus Vakarian,
+          en skicklig prickskytt med stark känsla för rättvisa, Tali’Zorah, en
+          teknisk expert från quarian-folket, och Liara T’Soni, en forskare som
+          studerar gamla civilisationer. En annan viktig karaktär är Urdnot
+          Wrex, en erfaren och kraftfull krogan-krigare. Alla dessa karaktärer
+          har egna personligheter och bakgrundshistorier, och dina val i spelet
+          påverkar hur deras relation till Shepard utvecklas och vilka öden de
+          får.
+        </p>
+        <a href="undersida2.html" class="more">Mer →</a>
+      </section>
+
+      <section class="category">
+        <h3>Gameplay</h3>
+        <p>
+          Gameplay i Mass Effect kombinerar action och rollspel. Du styr
+          Commander Shepard i tredjeperson, där du utforskar planeter, pratar
+          med olika karaktärer och deltar i strider. Under strider använder du
+          vapen, specialförmågor och tar skydd bakom objekt. Du kan också pausa
+          spelet för att ge order till ditt team och planera attacker. Spelet
+          innehåller dialogval som påverkar handlingen, relationer och hur
+          berättelsen utvecklas.
+        </p>
+        <a href="Gameplay.html" class="more">Mer →</a>
+      </section>
+
+      <section class="category">
+        <h3>Choices(Val)</h3>
+        <p>
+          Val är en central del av Mass Effect och påverkar hur berättelsen
+          utvecklas. Som Commander Shepard får du ofta fatta beslut i dialoger
+          och viktiga situationer, till exempel hur du behandlar andra
+          karaktärer eller vilka uppdrag du prioriterar. Dessa val kan förändra
+          relationer, vilka karaktärer som överlever och hur galaxen påverkas i
+          slutändan.
+        </p>
+        <a href="choices.html" class="more">Mer →</a>
+      </section>
+
+      <section class="category">
+        <h3>Lore</h3>
+        <p>
+          Mass Effect handlar om en rik och detaljerad sci-fi-värld där många
+          olika arter lever tillsammans i galaxen. Teknologi som massreläer gör
+          det möjligt att resa långa sträckor snabbt, och organisationer som
+          Citadel Council styr samarbetet mellan arterna. Samtidigt finns ett
+          uråldrigt hot i form av Reapers, maskinella varelser som återvänder i
+          cykler för att utplåna avancerade civilisationer.
+        </p>
+        <a href="lore.html" class="more">Mer →</a>
+      </section>
+    </main>
+    <button id="topBtn">
+      <img src="knapp.png" alt="Till toppen" />
+    </button>
+
+    <!-- MASS EFFECT LIVE STATS -->
+
+    <section class="mass-effect-stats">
+      <div class="stats-top">
+        <!-- GAME -->
+        <div class="stats-card game-card">
+          <div class="game-details">
+            <h2>MASS EFFECT</h2>
+
+            <span>Legendary Edition</span>
+
+            <div class="big-stat">
+              <p>Currently Online</p>
+
+              <h1 id="currentPlayers">Loading...</h1>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24H -->
+        <div class="stats-card">
+          <p class="card-title">24 Hr Peak</p>
+
+          <h1 id="peakPlayers">Loading...</h1>
+
+          <div class="mini-chart">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+        </div>
+
+        <!-- ALL TIME -->
+        <div class="stats-card">
+          <p class="card-title">All-Time Peak</p>
+
+          <h1 id="allTimePeak">Loading...</h1>
+
+          <div class="peak-line"></div>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="info-row">
+        <div class="info-box-live">
+          <h3>är mass effect fortfarande populärt?</h3>
+
+          <p>
+            About
+            <span id="todayPlayers"> Loading... </span>
+            activa spelare idag på Steam.
+          </p>
+        </div>
+
+        <div class="info-box-live">
+          <h3>Hela spelarbasen?</h3>
+
+          <p>Dessa statistik endast inkluderar Steam spelare.</p>
+        </div>
+      </div>
+
+      <!-- GRAPH -->
+      <div class="bottom-section">
+        <div class="history-box">
+          <div class="section-title">Populäritet</div>
+
+          <div class="graph-switch">
+            <button class="graph-btn active" id="monthBtn">Monthly</button>
+
+            <button class="graph-btn" id="weekBtn">Weekly</button>
+          </div>
+
+          <canvas id="populationChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

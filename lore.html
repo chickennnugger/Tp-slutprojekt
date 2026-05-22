@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mass Effect Lore</title>
+    <link rel="stylesheet" href="lore.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+
+    <button class="backButton" onclick="history.back()">Tillbaka</button>
+
+    <div class="container">
+      <h1 class="title">Mass Effect Lore</h1>
+
+      <div class="layout">
+        <!-- TIMELINE -->
+        <div class="rightSide">
+          <!-- ME1 -->
+          <div class="textBox timeline-item">
+            <div class="dot"></div>
+            <h2>Mass Effect 1</h2>
+            <p>Klicka för mer detaljer om spelets universum och karaktärer.</p>
+
+            <div class="moreInfo">
+              <h3>Raser</h3>
+              <ul>
+                <li><b>Asari:</b> Den äldsta rymdfarande rasen i galaxen...</li>
+                <li><b>Turianer:</b> En militärisk och disciplinär ras...</li>
+                <li><b>Krogan:</b> En krigisk ras från Tuchanka...</li>
+                <li><b>Salarianer:</b> Hyperintelligenta och kortlivade...</li>
+                <li>
+                  <b>Quarianer:</b> En tekniskt avancerad men hemlös ras...
+                </li>
+              </ul>
+
+              <h3>Hot och Story</h3>
+              <ul>
+                <li><b>Reapers:</b> En cyklisk maskinell ras...</li>
+                <li><b>Shepard:</b> Stoppar Saren...</li>
+                <li><b>Platser:</b> Citadel, Eden Prime, Virmire, Noveria</li>
+              </ul>
+
+              <h3>Karaktärer</h3>
+              <ul>
+                <li>Garrus, Liara, Ashley, Kaidan</li>
+                <li><b>Saren:</b> Tror Reapers är räddning</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ME2 -->
+          <div class="textBox timeline-item">
+            <div class="dot"></div>
+            <h2>Mass Effect 2</h2>
+            <p>Klicka för mer detaljer om Collectors och team-building.</p>
+
+            <div class="moreInfo">
+              <h3>Collectors</h3>
+              <ul>
+                <li>Förvridna Protheans kontrollerade av Reapers.</li>
+                <li>Opererar från Dark Space.</li>
+                <li>Bygger en mänsklig Reaper.</li>
+              </ul>
+
+              <h3>Shepards återkomst</h3>
+              <ul>
+                <li>Shepard återuppstår via “Lazarus Project”.</li>
+                <li>Cerberus leds av Illusive Man.</li>
+                <li>Shepard tvingas samarbeta med sin gamla fiende.</li>
+              </ul>
+
+              <h3>Team & lojalitet</h3>
+              <ul>
+                <li>Lojalitetsuppdrag påverkar överlevnad.</li>
+                <li>Moraliska val påverkar hela slutet.</li>
+                <li>Suicide Mission kräver perfekt teambalans.</li>
+              </ul>
+
+              <h3>Viktiga platser</h3>
+              <ul>
+                <li><b>Omega:</b> Kriminellt nav</li>
+                <li><b>Illium:</b> Företagsstyrd planet</li>
+                <li><b>Collector Base:</b> Final mission</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ME3 -->
+          <div class="textBox timeline-item">
+            <div class="dot"></div>
+            <h2>Mass Effect 3</h2>
+            <p>Klicka för mer detaljer om Reapers och slutet av trilogin.</p>
+
+            <div class="moreInfo">
+              <h3>Reaper-invasionen</h3>
+              <ul>
+                <li>Reapers invaderar galaxen i full skala.</li>
+                <li>Systematisk utrotning av civilisationer.</li>
+                <li>Indoctrination används för kontroll.</li>
+              </ul>
+
+              <h3>Galaktisk enighet</h3>
+              <ul>
+                <li>Shepard måste ena gamla fiender.</li>
+                <li>Krogan, Salarianer, Geth, Quarianer.</li>
+                <li>Val från tidigare spel påverkar kriget.</li>
+              </ul>
+
+              <h3>Slutet</h3>
+              <ul>
+                <li><b>Destroy:</b> Förstör syntetiskt liv</li>
+                <li><b>Control:</b> Shepard styr Reapers</li>
+                <li><b>Synthesis:</b> Fusion av livsformer</li>
+              </ul>
+
+              <h3>Karaktärer</h3>
+              <ul>
+                <li>Garrus, Tali, Liara, James, Javik</li>
+                <li><b>Harbinger:</b> Äldsta Reaper</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- HÖGER PANEL -->
+        <div class="infoPanel">
+          <h2 id="panelTitle">Mass Effect 1</h2>
+
+          <img id="panelImage" src="citadel.jpg" />
+
+          <p id="panelText">
+            Introduktion till universumet och kampen mot Reapers.
+          </p>
+
+          <div class="stats">
+            <div>
+              Platser:
+              <span id="statPlaces">30 to 40+ landningsbara platser</span>
+            </div>
+            <div>Squadmates: <span id="statSquadmates">6</span></div>
+            <div>Hotnivå: <span id="statThreat">Hög</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="lore.js"></script>
+  </body>
+</html>

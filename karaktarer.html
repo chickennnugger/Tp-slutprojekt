@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mass Effect Media</title>
+
+    <link rel="stylesheet" href="karaktarer.css" />
+  </head>
+
+  <body>
+    <!-- HERO IMAGE -->
+
+    <div class="hero">
+      <h1>Mass Effect Gallery</h1>
+    </div>
+
+    <button class="backButton" onclick="goBack()">← Tillbaka</button>
+
+    <!-- IMAGE GRID -->
+
+    <div class="gallery">
+      <div class="card" onclick="openModal(0)">
+        <img src="mass_effect_shephard.jpg" />
+        <p>Commander Shepard</p>
+      </div>
+
+      <div class="card" onclick="openModal(1)">
+        <img src="garrus.jpg" />
+        <p>Garrus Vakarian</p>
+      </div>
+
+      <div class="card" onclick="openModal(2)">
+        <img src="tali.jpg" />
+        <p>Tali'Zorah nar Rayya</p>
+      </div>
+
+      <div class="card" onclick="openModal(3)">
+        <img src="wrex.jpg" />
+        <p>Urdnot Wrex</p>
+      </div>
+
+      <div class="card" onclick="openModal(4)">
+        <img src="liara.jpeg" />
+        <p>Liara T'Soni</p>
+      </div>
+
+      <div class="card" onclick="openModal(5)">
+        <img src="LegionLE2.jpg" />
+        <p>Legion</p>
+      </div>
+
+      <div class="card" onclick="openModal(6)">
+        <img src="edi.jpg" />
+        <p>EDI</p>
+      </div>
+
+      <div class="card" onclick="openModal(7)">
+        <img src="joker.jpg" />
+        <p>Joker</p>
+      </div>
+
+      <div class="card" onclick="openModal(8)">
+        <img src="Anderson.jpg" />
+        <p>David Anderson</p>
+      </div>
+    </div>
+
+    <!-- POPUP -->
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <img id="modalImg" />
+        <p id="modalText"></p>
+      </div>
+    </div>
+
+    <script src="karaktarer.js"></script>
+  </body>
+</html>

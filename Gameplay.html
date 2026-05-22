@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mass Effect Gameplay</title>
+
+    <link rel="stylesheet" href="Gameplay.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+    <button class="backButton" onclick="goBack()">← Tillbaka</button>
+
+    <div class="container">
+      <h1 class="title">Classes</h1>
+
+      <div class="layout">
+        <!-- LEFT SIDE CLASSES -->
+
+        <div class="classes">
+          <div class="classCard" data-class="soldier">
+            <img src="soldier1.jpg" />
+            <span>Soldier</span>
+          </div>
+
+          <div class="classCard" data-class="engineer">
+            <img src="engineer.png" />
+            <span>Engineer</span>
+          </div>
+
+          <div class="classCard" data-class="adept">
+            <img src="adept.jpg" />
+            <span>Adept</span>
+          </div>
+
+          <div class="classCard" data-class="infiltrator">
+            <img src="infiltrator.png" />
+            <span>Infiltrator</span>
+          </div>
+
+          <div class="classCard" data-class="vanguard">
+            <img src="MassEffect2_VanguardEmblem.png" />
+            <span>Vanguard</span>
+          </div>
+
+          <div class="classCard" data-class="sentinel">
+            <img src="Sentinel_ME2.webp" />
+            <span>Sentinel</span>
+          </div>
+          <div class="squadBox">
+            <h2>Squad System</h2>
+
+            <p>
+              Under uppdrag kan Shepard ta med två squadmates. Varje karaktär
+              har unika förmågor som kan användas i strid.
+            </p>
+
+            <p>
+              Genom att kombinera biotiska, teknologiska och militära förmågor
+              kan laget skapa kraftfulla kombinationer mot fiender.
+            </p>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE GAMEPLAY TEXT -->
+
+        <div class="gameplayBox">
+          <h2>Gameplay</h2>
+
+          <p>
+            Mass Effect kombinerar tredjepersonsskjutning med rollspelsmekanik.
+            Spelaren styr Commander Shepard och reser genom galaxen för att
+            genomföra uppdrag, träffa olika arter och fatta beslut som påverkar
+            berättelsen.
+          </p>
+          <p>
+            Striderna använder en blandning av vapen, teknologiska förmågor och
+            biotiska krafter. Spelaren kan pausa striden för att ge order till
+            sitt team eller aktivera specialförmågor. Olika klasser fokuserar på
+            olika stridsstilar, till exempel ren vapenkraft, teknologi eller
+            biotiska krafter.
+          </p>
+
+          <p>
+            Under uppdragen utforskar spelaren planeter, rymdstationer och
+            främmande världar. Många platser innehåller sidouppdrag, resurser
+            och berättelser om galaxens historia och dess olika civilisationer.
+          </p>
+
+          <p>
+            Dialoger spelar också en stor roll i spelet. Genom dialogval kan
+            spelaren påverka relationer med andra karaktärer och fatta moraliska
+            beslut som förändrar hur historien utvecklas.
+          </p>
+
+          <p>
+            Tillsammans skapar utforskning, strid och berättelse ett stort
+            sci-fi-äventyr där spelarens val kan påverka hela galaxens framtid.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- POPUP -->
+
+    <div class="popup" id="popup">
+      <div class="popupContent">
+        <h2 id="classTitle"></h2>
+
+        <p id="classText"></p>
+      </div>
+    </div>
+
+    <script src="Gameplay.js"></script>
+  </body>
+</html>
